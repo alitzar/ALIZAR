@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account | ALIZAR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="auth-logo" href="index.html">ALIZAR<span>.</span></a>
+    <p class="auth-subtitle">YOUR SIGNATURE SCENT STARTS HERE</p>
+
+    <div class="auth-tabs">
+      <button id="loginTab" class="active" type="button">LOGIN</button>
+      <button id="signupTab" type="button">SIGN UP</button>
+    </div>
+
+    <form id="authForm" class="auth-form">
+      <div id="nameField" hidden>
+        <label>Full name<input id="fullName" type="text" placeholder="Enter your name" autocomplete="name"></label>
+      </div>
+      <label>Email address<input id="email" type="email" required placeholder="you@example.com" autocomplete="email"></label>
+      <label>Password<input id="password" type="password" required minlength="4" placeholder="Enter password" autocomplete="current-password"></label>
+      <div id="confirmField" hidden>
+        <label>Confirm password<input id="confirmPassword" type="password" placeholder="Re-enter password" autocomplete="new-password"></label>
+      </div>
+      <p id="authMessage" class="auth-message" aria-live="polite"></p>
+      <button class="auth-submit" id="submitAuth" type="submit">LOGIN</button>
+    </form>
+    <a class="auth-back" href="index.html">← Back to shopping</a>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>

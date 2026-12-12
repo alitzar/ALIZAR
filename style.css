@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--ink:#111111;--muted:#777777;--cream:#f1f1f1;--paper:#ffffff;--gold:#d4af37;--line:#dddddd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.site-header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.logo{font-weight:700;letter-spacing:3px;font-size:21px}.logo span{color:var(--gold)}nav{display:flex;gap:34px;color:#555;font-size:13px}nav a:hover{color:var(--gold)}.header-actions{display:flex;align-items:center;gap:15px}.account-link{font-size:12px;color:#555}.account-link:hover{color:var(--gold)}.logout-button{border:1px solid var(--line);background:white;padding:10px 12px;font-size:11px;cursor:pointer}.cart-button{background:var(--ink);color:white;border:0;padding:12px 18px;cursor:pointer}.cart-button span{margin-left:9px;color:#d4af37}.hero{min-height:500px;background:linear-gradient(120deg,#171717,#494035);color:#ffffff;padding:70px 10%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}.eyebrow{font-size:10px;letter-spacing:2.5px;color:var(--gold);font-weight:700}.hero h1{font:600 clamp(42px,5.5vw,70px)/1.08 'Playfair Display',serif;margin:18px 0}.hero h1 em{color:var(--gold);font-weight:500}.hero-copy>p:not(.eyebrow){max-width:430px;color:#dddddd;line-height:1.8;font-size:14px;margin-bottom:28px}.primary-button{display:inline-block;border:0;background:var(--ink);color:white;padding:15px 23px;font-size:12px;letter-spacing:.5px;cursor:pointer;text-align:center}.primary-button:hover{background:var(--gold)}.hero-image{height:350px;display:flex;justify-content:center;align-items:center}.hero-image img{height:100%;width:min(100%,390px);object-fit:cover;mix-blend-mode:normal}.collection{padding:85px 7%}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}.section-heading h2,.about h2{font:600 clamp(30px,4vw,42px) 'Playfair Display',serif;margin:8px 0}.section-heading>p{font-size:12px;color:var(--muted)}.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}.product-card{min-width:0}.product-photo{height:255px;background:var(--cream);display:flex;align-items:center;justify-content:center;overflow:hidden}.product-photo img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.product-card:hover .product-photo img{transform:scale(1.04)}.product-info{padding:14px 2px}.product-info h3{font:500 17px 'Playfair Display',serif;margin:0 0 7px}.product-info p{font-size:11px;color:var(--muted);margin:0 0 13px}.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px}.price{font-weight:700;font-size:13px}.add-button{border:1px solid var(--ink);background:transparent;padding:9px 11px;font-size:10px;cursor:pointer}.add-button:hover{background:var(--ink);color:white}.about{background:var(--cream);text-align:center;padding:75px 20%;}.about p:last-child{color:var(--muted);line-height:1.9;font-size:13px;max-width:600px;margin:15px auto 0}footer{padding:30px 7%;display:flex;align-items:center;justify-content:space-between}footer p{font-size:11px;color:var(--muted)}.overlay{position:fixed;inset:0;background:#0008;z-index:9;display:none}.overlay.show{display:block}.cart-panel{position:fixed;right:-440px;top:0;width:min(420px,100%);height:100vh;background:var(--paper);z-index:10;padding:25px;display:flex;flex-direction:column;transition:right .3s}.cart-panel.open{right:0}.panel-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.panel-heading h2{font:600 25px 'Playfair Display',serif;margin:0}.close-button{font-size:27px;border:0;background:none;cursor:pointer}.cart-items{flex:1;overflow:auto;padding:12px 0}.empty-cart{color:var(--muted);font-size:13px;text-align:center;padding:35px 0}.cart-row{display:grid;grid-template-columns:65px 1fr auto;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.cart-row img{width:65px;height:70px;object-fit:cover;background:var(--cream)}.cart-row h4{font:500 15px 'Playfair Display',serif;margin:0 0 5px}.cart-row small{color:var(--muted)}.quantity{display:flex;align-items:center;gap:8px;margin-top:8px}.quantity button{width:23px;height:23px;border:1px solid var(--line);background:white;cursor:pointer}.remove-button{border:0;background:none;color:#b83232;font-size:11px;cursor:pointer;margin-top:5px}.cart-bottom{border-top:1px solid var(--line);padding-top:18px}.total-line,.checkout-total{display:flex;justify-content:space-between;margin-bottom:18px}.full-button{width:100%}.modal{position:fixed;inset:0;background:#0008;z-index:12;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-content{background:var(--paper);width:min(480px,100%);max-height:92vh;overflow:auto;padding:25px}.modal form{padding-top:18px}.modal label{display:block;font-size:12px;font-weight:600;margin-bottom:13px}.modal input,.modal textarea,.modal select{display:block;width:100%;margin-top:7px;padding:11px;border:1px solid var(--line);background:white;outline-color:var(--gold);font-size:13px}.payment-note{background:var(--cream);padding:11px;font-size:11px;color:var(--muted);margin:4px 0 17px}.checkout-total{border-top:1px solid var(--line);padding-top:15px;font-size:14px}.small-note{font-size:10px;color:var(--muted);text-align:center;margin:13px 0 0}
+@media(max-width:850px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding:55px 7%;gap:20px}.hero-image{height:290px}.collection{padding:65px 5%}}
+@media(max-width:600px){.site-header{height:65px;padding:0 5%}nav{gap:13px;font-size:11px}.logo{font-size:17px;letter-spacing:2px}.cart-button{padding:10px 12px;font-size:11px}.hero{grid-template-columns:1fr;padding:48px 7%;gap:15px}.hero h1{font-size:48px}.hero-image{height:230px;grid-row:1}.hero-copy{grid-row:2}.section-heading{display:block}.section-heading>p{margin-top:10px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.product-photo{height:190px}.product-info h3{font-size:15px}.add-button{padding:8px;font-size:9px}.about{padding:55px 8%}footer{padding:25px 5%;display:block;text-align:center}footer p{margin-bottom:0}}
+
+/* Login and sign-up page */
+.auth-page{min-height:100vh;background:linear-gradient(120deg,#171717,#494035);display:flex;align-items:center;justify-content:center;padding:25px}.auth-card{width:min(440px,100%);background:#fff;padding:38px;box-shadow:0 18px 55px #0005}.auth-logo{display:block;text-align:center;font-size:25px;font-weight:700;letter-spacing:4px;margin-bottom:10px}.auth-logo span{color:var(--gold)}.auth-subtitle{text-align:center;color:var(--muted);font-size:12px;margin:0 0 25px}.auth-tabs{display:flex;border-bottom:1px solid var(--line);margin-bottom:22px}.auth-tabs button{flex:1;border:0;background:white;padding:12px;cursor:pointer;color:var(--muted);font-size:12px}.auth-tabs button.active{color:var(--ink);border-bottom:2px solid var(--gold);font-weight:700}.auth-form label{display:block;font-size:12px;font-weight:600;margin:14px 0}.auth-form input{display:block;width:100%;padding:13px;margin-top:7px;border:1px solid var(--line);outline-color:var(--gold);font-size:13px}.auth-message{font-size:12px;line-height:1.5;margin:12px 0;color:#a33;min-height:18px}.auth-back{display:block;text-align:center;margin-top:20px;font-size:12px;color:var(--muted)}.auth-back:hover{color:var(--gold)}.auth-disclaimer{font-size:10px;line-height:1.5;color:var(--muted);text-align:center;margin-top:18px}
+@media(max-width:600px){.header-actions{gap:8px}.account-link{font-size:10px}.logout-button{padding:8px;font-size:10px}.auth-card{padding:28px 22px}}
+
+
+/* Account popup - added while retaining the original ALIZAR storefront design */
+.auth-overlay{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(10,6,18,.78);backdrop-filter:blur(7px)}
+.auth-overlay.show{display:flex}
+.auth-popup{position:relative;width:min(530px,100%);max-height:94vh;overflow:auto;padding:38px 29px 28px;background:#201631;color:#f8f4ff;border:1px solid #40305b;border-radius:23px;box-shadow:0 25px 80px #0009}
+.auth-popup h2{font:700 30px 'DM Sans',Arial,sans-serif;margin:0 35px 8px 0;color:#fff}
+.popup-subtitle{margin:0 0 21px;color:#c1b5d2;font-size:16px;line-height:1.5}
+.auth-popup-close{position:absolute;right:22px;top:13px;border:0;background:transparent;color:#fff;font-size:30px;cursor:pointer}
+.popup-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:23px}
+.popup-tabs button{height:49px;border:1px solid #45345e;border-radius:14px;background:#140e20;color:#c9bdd9;font-weight:700;cursor:pointer}
+.popup-tabs button.active{background:linear-gradient(100deg,#ff5d62,#ff9360);border-color:transparent;color:#fff}
+.auth-popup label{display:block;color:#c9bdd9;font-size:15px;margin:15px 0}
+.auth-popup input{display:block;width:100%;height:55px;margin-top:8px;padding:0 15px;border-radius:14px;border:1px solid #45345e;background:#140e20;color:#fff;outline:none}
+.auth-popup input:focus{border-color:#ff9360}
+.popup-submit{width:100%;height:59px;margin-top:17px;border:0;border-radius:15px;background:linear-gradient(100deg,#ff5d62,#ff9360);color:white;font-size:17px;font-weight:700;cursor:pointer}
+.popup-auth-message{min-height:18px;margin:8px 0 0;color:#ffb7a8;font-size:13px}
+@media(max-width:560px){.auth-popup{padding:34px 20px 23px}.auth-popup h2{font-size:25px}.popup-subtitle{font-size:14px}}
+
+
+/* ALIZAR account page - clean white layout from the supplied reference */
+.auth-page{
+  min-height:100vh;background:#fff;color:#111;display:flex;align-items:flex-start;
+  justify-content:center;padding:56px 24px 45px;font-family:Arial,Helvetica,sans-serif
+}
+.auth-card{width:min(546px,100%);background:#fff;padding:0;box-shadow:none}
+.auth-logo{display:block;text-align:center;color:#080808;font-size:37px;font-weight:700;
+  letter-spacing:7px;margin:0 0 19px;text-decoration:none}
+.auth-logo span{color:#c6a15b}
+.auth-page .auth-subtitle{text-align:center;color:#777;font-size:16px;letter-spacing:.2px;margin:0 0 44px}
+.auth-page .auth-tabs{display:flex;border-bottom:1px solid #ddd;margin:0 0 35px}
+.auth-page .auth-tabs button{flex:1;height:49px;border:0;border-bottom:3px solid transparent;
+  background:#fff;color:#777;font-size:16px;font-weight:400;cursor:pointer}
+.auth-page .auth-tabs button.active{color:#111;border-bottom-color:#d0ad37;font-weight:700}
+.auth-page .auth-form label{display:block;font-size:16px;font-weight:600;color:#111;margin:0 0 22px}
+.auth-page .auth-form input{display:block;width:100%;height:66px;margin-top:11px;padding:0 20px;
+  border:1px solid #d8d8d8;border-radius:0;background:#fff;color:#111;font-size:18px;outline:none}
+.auth-page .auth-form input:focus{border-color:#c6a15b}
+.auth-page .auth-form input::placeholder{color:#777;opacity:1}
+.auth-page .auth-message{font-size:13px;color:#a33;min-height:18px;margin:0 0 12px}
+.auth-submit{display:block;width:100%;height:69px;margin-top:43px;border:0;border-radius:0;
+  background:#111;color:#fff;font-size:16px;font-weight:400;cursor:pointer}
+.auth-submit:hover{background:#292929}
+.auth-page .auth-back{display:block;text-align:center;margin-top:31px;color:#777;font-size:16px;text-decoration:none}
+.auth-page .auth-back:hover{color:#b08b2d}
+@media(max-width:600px){
+  .auth-page{padding:48px 22px 35px}
+  .auth-logo{font-size:32px}
+  .auth-page .auth-subtitle{font-size:14px;margin-bottom:34px}
+  .auth-page .auth-tabs{margin-bottom:29px}
+  .auth-page .auth-form input{height:58px;font-size:16px}
+  .auth-submit{height:60px;margin-top:30px}
+}
+
+
+/* Centered white ALIZAR login / sign-up popup */
+.account-overlay{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.58);backdrop-filter:blur(5px)}
+.account-overlay.show{display:flex}
+.account-popup{position:relative;width:min(600px,100%);max-height:94vh;overflow:auto;background:#fff;color:#111;padding:48px 48px 35px;box-shadow:0 22px 70px rgba(0,0,0,.25)}
+.account-popup-close{position:absolute;right:20px;top:13px;border:0;background:transparent;color:#333;font-size:29px;line-height:1;cursor:pointer}
+.popup-brand{display:block;text-align:center;color:#080808;font-size:37px;font-weight:700;letter-spacing:5px;text-decoration:none}
+.popup-brand span{color:#c6a15b}
+.popup-tagline{text-align:center;color:#777;font-size:16px;margin:17px 0 43px}
+.popup-auth-tabs{display:flex;border-bottom:1px solid #ddd;margin:0 0 35px}
+.popup-auth-tabs button{flex:1;height:49px;border:0;border-bottom:3px solid transparent;background:#fff;color:#777;font-size:16px;cursor:pointer}
+.popup-auth-tabs button.active{color:#111;border-bottom-color:#d0ad37;font-weight:700}
+.popup-auth-form label{display:block;font-size:16px;font-weight:600;color:#111;margin:0 0 22px}
+.popup-auth-form input{display:block;width:100%;height:62px;margin-top:11px;padding:0 20px;border:1px solid #d8d8d8;background:#fff;color:#111;font-size:17px;outline:none}
+.popup-auth-form input:focus{border-color:#c6a15b}
+.popup-auth-form input::placeholder{color:#777;opacity:1}
+.popup-auth-message{min-height:18px;margin:0 0 10px;color:#a33;font-size:13px}
+.popup-auth-submit{display:block;width:100%;height:66px;margin-top:28px;border:0;border-radius:0;background:#111;color:#fff;font-size:16px;cursor:pointer}
+.popup-auth-submit:hover{background:#292929}
+.popup-back-shopping{display:block;margin:27px auto 0;border:0;background:none;color:#777;font-size:16px;cursor:pointer}
+.popup-back-shopping:hover{color:#b08b2d}
+@media(max-width:600px){.account-popup{padding:42px 23px 28px}.popup-brand{font-size:31px}.popup-tagline{font-size:13px;margin-bottom:32px}.popup-auth-form input{height:55px;font-size:15px}}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALIZAR | Men's Fragrances</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">ALIZAR<span>.</span></a>
+    <nav><a href="#home">Home</a><a href="#products">Shop</a><a href="#about">About</a></nav>
+    <div class="header-actions"><a class="account-link" id="accountLink" href="#account">Login / Sign Up</a><button class="logout-button" id="logoutButton" type="button" hidden>Logout</button><button class="cart-button" id="openCart" type="button">Cart <span id="cartCount">0</span></button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ART OF PERSONAL SCENT</p>
+        <h1>Make your<br><em>presence</em> unforgettable.</h1>
+        <p>Discover fragrances made for confidence, character, and every moment.</p>
+        <a class="primary-button" href="#products">Explore collection</a>
+      </div>
+      <div class="hero-image"><img src="images/perfume01.jpg" alt="Featured men's fragrance"></div>
+    </section>
+
+    <section class="collection" id="products">
+      <div class="section-heading"><div><p class="eyebrow">ALIZAR COLLECTION</p><h2>Find your signature scent</h2></div><p>24 fragrances · Made for him</p></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about" id="about"><p class="eyebrow">ABOUT ALIZAR</p><h2>A scent says what words cannot.</h2><p>ALIZAR brings together a collection of men's fragrances for everyday wear, special occasions, and everything in between. Choose the scent that feels like you.</p></section>
+  </main>
+
+  <footer><a class="logo" href="#home">ALIZAR<span>.</span></a><p>© 2026 ALIZAR. </p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="panel-heading"><h2>Your Cart</h2><button class="close-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-bottom"><div class="total-line"><span>Total</span><strong id="cartTotal">₱0.00</strong></div><button class="primary-button full-button" id="checkoutButton" type="button">Proceed to checkout</button></div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-content">
+      <div class="panel-heading"><h2 id="checkoutTitle">Checkout</h2><button class="close-button" id="closeCheckout" aria-label="Close checkout">×</button></div>
+      <form id="checkoutForm">
+        <label>Full name<input name="customerName" type="text" required placeholder="Your full name"></label>
+        <label>Phone number<input name="phone" type="tel" required placeholder="09XXXXXXXXX"></label>
+        <label>Delivery address<textarea name="address" required rows="3" placeholder="House number, street, barangay, city"></textarea></label>
+        <label>Payment method<select name="payment" id="paymentMethod" required><option value="COD">Cash on Delivery (COD)</option><option value="GCash">GCash</option><option value="Maya">Maya</option></select></label>
+        <div id="walletDetails" class="payment-note" hidden>
+<strong id="walletLabel">Pay ALIZAR</strong>
+<label>Your e-wallet number<input name="senderWallet" id="senderWallet" type="tel" placeholder="Your GCash or Maya number"></label>
+<small>Enter the e-wallet number you used to send your payment.</small>
+</div>
+<div id="paymentNote" class="payment-note">Pay in cash when your order is delivered.</div>
+        <div class="checkout-total"><span>Order total</span><strong id="checkoutTotal">₱0.00</strong></div>
+        <button class="primary-button full-button" type="submit">Place order</button>
+      </form>
+    
+    </div>
+  </div>
+
+
+  <div class="account-overlay" id="accountOverlay" aria-hidden="true">
+    <section class="account-popup" role="dialog" aria-modal="true" aria-labelledby="popupBrand">
+      <button class="account-popup-close" id="accountPopupClose" type="button" aria-label="Close">×</button>
+      <a class="popup-brand" id="popupBrand" href="#home">ALIZAR<span>.</span></a>
+      <p class="popup-tagline">YOUR SIGNATURE SCENT STARTS HERE</p>
+      <div class="popup-auth-tabs">
+        <button type="button" id="popupLoginTab" class="active">LOGIN</button>
+        <button type="button" id="popupSignupTab">SIGN UP</button>
+      </div>
+      <form id="popupAuthForm" class="popup-auth-form">
+        <div id="popupNameField" hidden>
+          <label>Full name<input name="fullName" type="text" placeholder="Enter your name" autocomplete="name"></label>
+        </div>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com" autocomplete="email"></label>
+        <label>Password<input name="password" type="password" required minlength="4" placeholder="Enter password" autocomplete="current-password"></label>
+        <div id="popupConfirmField" hidden>
+          <label>Confirm password<input name="confirmPassword" type="password" placeholder="Re-enter password" autocomplete="new-password"></label>
+        </div>
+        <p class="popup-auth-message" id="popupAuthMessage" aria-live="polite"></p>
+        <button class="popup-auth-submit" id="popupAuthSubmit" type="submit">LOGIN</button>
+      </form>
+      <button class="popup-back-shopping" id="popupBackShopping" type="button">← Back to shopping</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
